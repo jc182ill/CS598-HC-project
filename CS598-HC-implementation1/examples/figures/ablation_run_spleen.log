@@ -1,0 +1,104 @@
+Device: cuda
+Data root: examples/data/spleen   HU window: (-160.0, 240.0)
+Running λ sweep over (0.0, 0.5, 1.0, 2.0) for 20 epochs, batch=8
+Config: min/max_size=256/256  anchors=((16,), (32,), (64,), (128,), (256,))  eval_iou=0.3  eval_score_thresh=0.005
+Train patients: ['patient_10', 'patient_12', 'patient_13', 'patient_14', 'patient_16', 'patient_2', 'patient_3', 'patient_6', 'patient_8']   Val patients: ['patient_9']
+Train slices: 280   Val slices: 25
+
+== seg_weight = 0.0 ==
+  [λ=0.00] ep  1/20: train_total=1.370  val_ap30=0.553  val_f1=0.006  val_seg_iou=0.015  max_score=0.304
+  [λ=0.00] ep  2/20: train_total=1.150  val_ap30=0.441  val_f1=0.006  val_seg_iou=0.015  max_score=0.401
+  [λ=0.00] ep  3/20: train_total=1.000  val_ap30=0.560  val_f1=0.008  val_seg_iou=0.015  max_score=0.617
+  [λ=0.00] ep  4/20: train_total=0.943  val_ap30=0.695  val_f1=0.006  val_seg_iou=0.015  max_score=0.393
+  [λ=0.00] ep  5/20: train_total=0.797  val_ap30=0.853  val_f1=0.007  val_seg_iou=0.015  max_score=0.561
+  [λ=0.00] ep  6/20: train_total=0.767  val_ap30=0.862  val_f1=0.008  val_seg_iou=0.015  max_score=0.667
+  [λ=0.00] ep  7/20: train_total=0.622  val_ap30=0.858  val_f1=0.009  val_seg_iou=0.015  max_score=0.572
+  [λ=0.00] ep  8/20: train_total=0.550  val_ap30=0.881  val_f1=0.011  val_seg_iou=0.015  max_score=0.694
+  [λ=0.00] ep  9/20: train_total=0.490  val_ap30=0.941  val_f1=0.017  val_seg_iou=0.015  max_score=0.674
+  [λ=0.00] ep 10/20: train_total=0.403  val_ap30=0.949  val_f1=0.024  val_seg_iou=0.015  max_score=0.857
+  [λ=0.00] ep 11/20: train_total=0.406  val_ap30=0.951  val_f1=0.019  val_seg_iou=0.015  max_score=0.845
+  [λ=0.00] ep 12/20: train_total=0.356  val_ap30=0.947  val_f1=0.020  val_seg_iou=0.014  max_score=0.649
+  [λ=0.00] ep 13/20: train_total=0.330  val_ap30=0.936  val_f1=0.018  val_seg_iou=0.015  max_score=0.887
+  [λ=0.00] ep 14/20: train_total=0.303  val_ap30=0.946  val_f1=0.018  val_seg_iou=0.014  max_score=0.971
+  [λ=0.00] ep 15/20: train_total=0.260  val_ap30=0.936  val_f1=0.039  val_seg_iou=0.014  max_score=0.878
+  [λ=0.00] ep 16/20: train_total=0.240  val_ap30=0.873  val_f1=0.024  val_seg_iou=0.013  max_score=0.935
+  [λ=0.00] ep 17/20: train_total=0.243  val_ap30=0.949  val_f1=0.024  val_seg_iou=0.014  max_score=0.979
+  [λ=0.00] ep 18/20: train_total=0.251  val_ap30=0.907  val_f1=0.016  val_seg_iou=0.013  max_score=0.958
+  [λ=0.00] ep 19/20: train_total=0.241  val_ap30=0.901  val_f1=0.014  val_seg_iou=0.013  max_score=0.975
+  [λ=0.00] ep 20/20: train_total=0.218  val_ap30=0.926  val_f1=0.017  val_seg_iou=0.012  max_score=0.958
+
+== seg_weight = 0.5 ==
+  [λ=0.50] ep  1/20: train_total=1.520  val_ap30=0.544  val_f1=0.006  val_seg_iou=0.000  max_score=0.358
+  [λ=0.50] ep  2/20: train_total=1.177  val_ap30=0.548  val_f1=0.006  val_seg_iou=0.000  max_score=0.356
+  [λ=0.50] ep  3/20: train_total=1.045  val_ap30=0.649  val_f1=0.006  val_seg_iou=0.091  max_score=0.477
+  [λ=0.50] ep  4/20: train_total=0.960  val_ap30=0.718  val_f1=0.006  val_seg_iou=0.254  max_score=0.284
+  [λ=0.50] ep  5/20: train_total=0.871  val_ap30=0.854  val_f1=0.009  val_seg_iou=0.370  max_score=0.511
+  [λ=0.50] ep  6/20: train_total=0.778  val_ap30=0.862  val_f1=0.006  val_seg_iou=0.231  max_score=0.670
+  [λ=0.50] ep  7/20: train_total=0.694  val_ap30=0.848  val_f1=0.007  val_seg_iou=0.559  max_score=0.618
+  [λ=0.50] ep  8/20: train_total=0.608  val_ap30=0.881  val_f1=0.008  val_seg_iou=0.555  max_score=0.766
+  [λ=0.50] ep  9/20: train_total=0.523  val_ap30=0.946  val_f1=0.010  val_seg_iou=0.506  max_score=0.713
+  [λ=0.50] ep 10/20: train_total=0.452  val_ap30=0.905  val_f1=0.015  val_seg_iou=0.588  max_score=0.949
+  [λ=0.50] ep 11/20: train_total=0.383  val_ap30=0.915  val_f1=0.022  val_seg_iou=0.544  max_score=0.938
+  [λ=0.50] ep 12/20: train_total=0.350  val_ap30=0.923  val_f1=0.025  val_seg_iou=0.554  max_score=0.976
+  [λ=0.50] ep 13/20: train_total=0.329  val_ap30=0.895  val_f1=0.023  val_seg_iou=0.554  max_score=0.911
+  [λ=0.50] ep 14/20: train_total=0.325  val_ap30=0.916  val_f1=0.045  val_seg_iou=0.504  max_score=0.896
+  [λ=0.50] ep 15/20: train_total=0.291  val_ap30=0.892  val_f1=0.018  val_seg_iou=0.537  max_score=0.968
+  [λ=0.50] ep 16/20: train_total=0.295  val_ap30=0.874  val_f1=0.035  val_seg_iou=0.601  max_score=0.944
+  [λ=0.50] ep 17/20: train_total=0.271  val_ap30=0.865  val_f1=0.034  val_seg_iou=0.585  max_score=0.991
+  [λ=0.50] ep 18/20: train_total=0.241  val_ap30=0.908  val_f1=0.031  val_seg_iou=0.616  max_score=0.984
+  [λ=0.50] ep 19/20: train_total=0.213  val_ap30=0.883  val_f1=0.033  val_seg_iou=0.618  max_score=0.986
+  [λ=0.50] ep 20/20: train_total=0.217  val_ap30=0.868  val_f1=0.032  val_seg_iou=0.621  max_score=0.992
+
+== seg_weight = 1.0 ==
+  [λ=1.00] ep  1/20: train_total=1.584  val_ap30=0.466  val_f1=0.006  val_seg_iou=0.000  max_score=0.225
+  [λ=1.00] ep  2/20: train_total=1.189  val_ap30=0.577  val_f1=0.006  val_seg_iou=0.000  max_score=0.287
+  [λ=1.00] ep  3/20: train_total=1.065  val_ap30=0.594  val_f1=0.006  val_seg_iou=0.235  max_score=0.297
+  [λ=1.00] ep  4/20: train_total=0.964  val_ap30=0.813  val_f1=0.006  val_seg_iou=0.176  max_score=0.424
+  [λ=1.00] ep  5/20: train_total=0.856  val_ap30=0.900  val_f1=0.010  val_seg_iou=0.507  max_score=0.616
+  [λ=1.00] ep  6/20: train_total=0.740  val_ap30=0.898  val_f1=0.014  val_seg_iou=0.519  max_score=0.521
+  [λ=1.00] ep  7/20: train_total=0.620  val_ap30=0.881  val_f1=0.015  val_seg_iou=0.549  max_score=0.751
+  [λ=1.00] ep  8/20: train_total=0.530  val_ap30=0.916  val_f1=0.021  val_seg_iou=0.522  max_score=0.742
+  [λ=1.00] ep  9/20: train_total=0.521  val_ap30=0.927  val_f1=0.013  val_seg_iou=0.487  max_score=0.705
+  [λ=1.00] ep 10/20: train_total=0.443  val_ap30=0.823  val_f1=0.018  val_seg_iou=0.492  max_score=0.837
+  [λ=1.00] ep 11/20: train_total=0.393  val_ap30=0.885  val_f1=0.034  val_seg_iou=0.509  max_score=0.933
+  [λ=1.00] ep 12/20: train_total=0.397  val_ap30=0.929  val_f1=0.025  val_seg_iou=0.530  max_score=0.889
+  [λ=1.00] ep 13/20: train_total=0.351  val_ap30=0.903  val_f1=0.046  val_seg_iou=0.609  max_score=0.963
+  [λ=1.00] ep 14/20: train_total=0.297  val_ap30=0.853  val_f1=0.034  val_seg_iou=0.526  max_score=0.946
+  [λ=1.00] ep 15/20: train_total=0.284  val_ap30=0.938  val_f1=0.031  val_seg_iou=0.563  max_score=0.956
+  [λ=1.00] ep 16/20: train_total=0.285  val_ap30=0.875  val_f1=0.028  val_seg_iou=0.580  max_score=0.957
+  [λ=1.00] ep 17/20: train_total=0.288  val_ap30=0.858  val_f1=0.022  val_seg_iou=0.510  max_score=0.978
+  [λ=1.00] ep 18/20: train_total=0.274  val_ap30=0.885  val_f1=0.049  val_seg_iou=0.590  max_score=0.969
+  [λ=1.00] ep 19/20: train_total=0.246  val_ap30=0.890  val_f1=0.042  val_seg_iou=0.591  max_score=0.963
+  [λ=1.00] ep 20/20: train_total=0.221  val_ap30=0.928  val_f1=0.038  val_seg_iou=0.603  max_score=0.974
+
+== seg_weight = 2.0 ==
+  [λ=2.00] ep  1/20: train_total=1.778  val_ap30=0.337  val_f1=0.006  val_seg_iou=0.000  max_score=0.284
+  [λ=2.00] ep  2/20: train_total=1.325  val_ap30=0.542  val_f1=0.006  val_seg_iou=0.000  max_score=0.323
+  [λ=2.00] ep  3/20: train_total=1.213  val_ap30=0.637  val_f1=0.006  val_seg_iou=0.369  max_score=0.452
+  [λ=2.00] ep  4/20: train_total=1.101  val_ap30=0.648  val_f1=0.006  val_seg_iou=0.205  max_score=0.345
+  [λ=2.00] ep  5/20: train_total=0.984  val_ap30=0.813  val_f1=0.010  val_seg_iou=0.440  max_score=0.543
+  [λ=2.00] ep  6/20: train_total=0.873  val_ap30=0.848  val_f1=0.008  val_seg_iou=0.456  max_score=0.481
+  [λ=2.00] ep  7/20: train_total=0.746  val_ap30=0.892  val_f1=0.015  val_seg_iou=0.325  max_score=0.481
+  [λ=2.00] ep  8/20: train_total=0.660  val_ap30=0.893  val_f1=0.016  val_seg_iou=0.399  max_score=0.599
+  [λ=2.00] ep  9/20: train_total=0.550  val_ap30=0.881  val_f1=0.022  val_seg_iou=0.618  max_score=0.859
+  [λ=2.00] ep 10/20: train_total=0.471  val_ap30=0.934  val_f1=0.028  val_seg_iou=0.532  max_score=0.760
+  [λ=2.00] ep 11/20: train_total=0.461  val_ap30=0.935  val_f1=0.053  val_seg_iou=0.613  max_score=0.938
+  [λ=2.00] ep 12/20: train_total=0.413  val_ap30=0.826  val_f1=0.037  val_seg_iou=0.491  max_score=0.953
+  [λ=2.00] ep 13/20: train_total=0.420  val_ap30=0.938  val_f1=0.038  val_seg_iou=0.578  max_score=0.931
+  [λ=2.00] ep 14/20: train_total=0.361  val_ap30=0.915  val_f1=0.029  val_seg_iou=0.564  max_score=0.922
+  [λ=2.00] ep 15/20: train_total=0.353  val_ap30=0.920  val_f1=0.015  val_seg_iou=0.560  max_score=0.924
+  [λ=2.00] ep 16/20: train_total=0.314  val_ap30=0.909  val_f1=0.056  val_seg_iou=0.590  max_score=0.976
+  [λ=2.00] ep 17/20: train_total=0.312  val_ap30=0.917  val_f1=0.049  val_seg_iou=0.582  max_score=0.968
+  [λ=2.00] ep 18/20: train_total=0.308  val_ap30=0.895  val_f1=0.020  val_seg_iou=0.591  max_score=0.913
+  [λ=2.00] ep 19/20: train_total=0.269  val_ap30=0.901  val_f1=0.047  val_seg_iou=0.590  max_score=0.881
+  [λ=2.00] ep 20/20: train_total=0.257  val_ap30=0.976  val_f1=0.057  val_seg_iou=0.603  max_score=0.980
+
+=== Final val metrics ===
+     λ |  AP@0.3 |  AP@0.5 |     F1 | precision | recall | seg IoU
+------------------------------------------------------------------
+  0.00 |   0.926 |   0.810 |  0.017 |     0.009 |  0.960 |   0.012
+  0.50 |   0.868 |   0.802 |  0.032 |     0.016 |  0.960 |   0.621
+  1.00 |   0.928 |   0.791 |  0.038 |     0.019 |  0.960 |   0.603
+  2.00 |   0.976 |   0.850 |  0.057 |     0.029 |  1.000 |   0.603
+Wrote /home/mark/CS598-HC/examples/figures/ablation_results_spleen.json
+Wrote /home/mark/CS598-HC/examples/figures/ablation_results_spleen.png
