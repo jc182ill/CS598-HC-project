@@ -1,19 +1,16 @@
-Title: Add Retina U-Net Detection Task
+Add Retina U-Net Detection Task
 
-Name: Jeffrey Chen
-NetID/email: jc182@illinois.edu
+Jeffrey Chen
+jc182@illinois.edu
 
-Name: Mark Chen
-NetID/email: mc2115@illinois.edu
+Mark Chen
+mc2115@illinois.edu
 
-Type of Contribution:
-Task
+Task Contribution:
 
-Paper:
 Retina U-Net: Embarrassingly Simple Exploitation of Segmentation Supervision for Medical Object Detection
 (Link: https://arxiv.org/abs/1811.08661)
 
-High-Level Description:
 This PR implements a standalone task for converting segmentation masks
 into object detection targets, inspired by the Retina U-Net framework.
 The task extracts bounding boxes and labels from segmentation masks,
